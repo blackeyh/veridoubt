@@ -1,0 +1,16 @@
+pycache/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+.agents/
+.codex/
+
+data/raw/
+results/raw_generations/
+models/
+checkpoints/
+
+.DS_Store
